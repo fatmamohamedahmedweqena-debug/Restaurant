@@ -1,0 +1,483 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* Header & Hero */
+        header {
+            background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                      url('./home_bg.jpeg');
+                      background-repeat: no-repeat;
+                      background-size: cover;
+            min-height: 90vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+        }
+
+        .logo1 img{
+            width: 20%;
+            font-size: 2rem;
+            font-weight: bold;
+            color: rgba(225, 168, 92, 0.984);
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        nav ul li {
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        nav ul li:hover {
+            color: rgba(225, 168, 92, 0.984);
+        }
+
+        .center {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .center h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .highlight {
+            color: rgba(225, 168, 92, 0.984);
+        }
+
+        .center p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+        }
+
+        button {
+            background: transparent;
+            border: 2px solid white;
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            background: rgba(225, 168, 92, 0.984);
+            border-color: rgba(225, 168, 92, 0.984);
+        }
+
+        /* About Section */
+        .about {
+            background-color: #f6f3f3;
+            padding: 80px 5%;
+        }
+
+        .about h1 {
+            color: #333;
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .about h5 {
+            text-align: center;
+            color: gray;
+            margin-bottom: 40px;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .text p {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .button2 {
+            background-color: rgba(0, 0, 0, 0.663);
+        }
+
+        /* Offers Section */
+        .offers {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('./offer-background.jpg') ;
+                        background-repeat: no-repeat;
+                        background-size: cover;
+            padding: 80px 5%;
+            color: white;
+        }
+
+        .offers h1 {
+            text-align: center;
+            color: orange;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .offers > p {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .all {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .offer-item {
+            text-align: center;
+        }
+
+        .offer-item img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+
+        .offer-item h2 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .offer-item .price {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .offer-item .price del {
+            color: #999;
+        }
+
+        .offer-item .price span {
+            color: orange;
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+
+        /* Menu Section */
+        .menu {
+            padding: 80px 5%;
+            background: white;
+        }
+
+        .menu h1 {
+            color: #333;
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .menu h5 {
+            text-align: center;
+            color: gray;
+            margin-bottom: 50px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto 40px;
+        }
+
+        .menu-item {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .menu-item img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .menu-info {
+            flex: 1;
+        }
+
+        .menu-info h6 {
+            font-size: 1.3rem;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .menu-info h6 .price {
+            color: orange;
+        }
+
+        .menu-info p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .menu-center {
+            text-align: center;
+        }
+
+        .menu-center button {
+            background-color: rgb(241, 188, 90);
+            border-color: rgb(241, 188, 90);
+            color: #333;
+        }
+
+        /* Time Slots */
+        .logo {
+            background:
+                        url('./daytime_bg.jpeg') center/cover;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 60px 5%;
+        }
+
+        .time-slot {
+            text-align: center;
+            color: white;
+        }
+
+        .time-slot img {
+            width: 100px;
+            height: 80px;
+            margin-bottom: 15px;
+        }
+
+        .time-slot h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* Gallery */
+        .selection {
+            background: 
+                        url('./offer-background.jpg') center/cover;
+            padding: 80px 5%;
+        }
+
+        .selection h1 {
+            color: white;
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .gallery-grid img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Contact Section */
+        .content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            padding: 80px 5%;
+            background-color: rgb(223, 216, 207);
+        }
+
+        .info h3 {
+            font-size: 1.5rem;
+            color: rgb(45, 87, 123);
+            margin-bottom: 15px;
+        }
+
+        .info p {
+            color: rgb(100, 100, 100);
+            margin-bottom: 10px;
+        }
+
+        .icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .icons div {
+            width: 40px;
+            height: 40px;
+           
+            border-radius: 50%;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+       
+
+        .form form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .form input,
+        .form textarea {
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .form .submit {
+            background-color: rgb(241, 188, 90);
+            border-color: rgb(241, 188, 90);
+            color: #333;
+            width: 100%;
+        }
+
+        footer {
+            background-color: rgb(60, 60, 97);
+            padding: 30px;
+            text-align: center;
+            color: white;
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        .menu-toggle span {
+            width: 30px;
+            height: 3px;
+            background: white;
+        }
+
+        /* Media Queries */
+        @media (max-width: 768px) {
+            .nav {
+                flex-wrap: wrap;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            nav ul {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                text-align: center;
+                padding: 20px 0;
+            }
+
+            nav ul.active {
+                display: flex;
+            }
+
+            .center h1 {
+                font-size: 2rem;
+            }
+
+            .center p {
+                font-size: 1.2rem;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .menu-item {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .menu-info h6 {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .logo {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .center h1 {
+                font-size: 1.5rem;
+            }
+
+            .offers h1,
+            .menu h1,
+            .selection h1 {
+                font-size: 1.8rem;
+            }
+
+            .logo {
+                grid-template-columns: 1fr;
+            }
+
+            .all {
+                grid-template-columns: 1fr;
+            }
+        }
